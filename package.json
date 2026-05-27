@@ -1,0 +1,16 @@
+{
+  "name": "k3d-community-setup-bot",
+  "version": "1.0.0",
+  "description": "K3D Community Discord setup bot for Railway",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.17.3"
+  }
+}
